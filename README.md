@@ -1,5 +1,7 @@
 # 📚 BookNook Books: ETL Pipeline, SQL Analysis & Sales Dashboard
 
+**🔗 [Live dashboard](https://booknook-nouman.streamlit.app/)**
+
 An end-to-end data analytics project for a fictional Pakistani online bookstore. A Python ETL pipeline cleans a messy order export and loads it into PostgreSQL, SQL queries answer the owner's business questions, a Jupyter notebook visualizes the results (including an interactive city map), and a Streamlit dashboard lets you explore the data with filters.
 
 > **Note on the data:** all data is **synthetic**. It was generated for this project with `scripts/generate_data.py` (fixed random seed, so it is reproducible). Patterns such as the August back-to-school spike were built into the generator, so the findings below illustrate the analysis and are not real-world discoveries.
